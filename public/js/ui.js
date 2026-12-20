@@ -312,7 +312,7 @@
               <input
                 type="search"
                 id="global-search-input"
-                placeholder="Search headphones, laptops, sneakers, kitchen..."
+                placeholder="Search products, brands, categories..."
                 value="${escapeHtml(currentSearch)}"
               />
               <button type="submit" class="search-submit-btn" aria-label="Search">
