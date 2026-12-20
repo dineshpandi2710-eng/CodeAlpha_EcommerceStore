@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#bfdbfe" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#bfdbfe" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="48%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="darkMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="290" r="220" fill="url(#glow)"/>
+  
+    <defs>
+      <linearGradient id="flask" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#1e40af"/>
+        <stop offset="32%" stop-color="#3b82f6"/>
+        <stop offset="68%" stop-color="#2563eb"/>
+        <stop offset="100%" stop-color="#1e3a8a"/>
+      </linearGradient>
+    </defs>
+    <ellipse cx="300" cy="508" rx="90" ry="18" fill="#1e3a8a" opacity="0.22" filter="url(#shadow)"/>
+    <path d="M270 100 Q300 62 330 100" fill="none" stroke="#0f172a" stroke-width="14" stroke-linecap="round"/>
+    <rect x="252" y="108" width="96" height="48" rx="10" fill="url(#darkMetal)"/>
+    <rect x="260" y="156" width="80" height="20" fill="url(#metal)"/>
+    <path d="M248 182 L352 182 L374 222 L374 470 Q374 502 340 502 L260 502 Q226 502 226 470 L226 222 Z" fill="url(#flask)"/>
+    <rect x="242" y="232" width="16" height="240" rx="8" fill="#93c5fd" opacity="0.34"/>
+    <circle cx="300" cy="340" r="24" fill="none" stroke="#dbeafe" stroke-width="3" opacity="0.6"/>
+  
+</svg>

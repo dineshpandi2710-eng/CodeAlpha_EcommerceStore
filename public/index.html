@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaMart — Modern Online Shopping Store</title>
+    <meta name="description" content="Shop curated electronics, fashion, home essentials, beauty, fitness, and accessories with fast delivery and special offers at NovaMart." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-card">
+            <div class="hero-content">
+              <span class="hero-eyebrow">
+                <i data-lucide="sparkles" style="width:14px;height:14px;"></i>
+                New Season Collection &bull; Up to 30% Off
+              </span>
+              <h1 class="hero-title">
+                Discover Smarter<br />
+                <span class="text-gradient">Everyday Shopping</span>
+              </h1>
+              <p class="hero-subtitle">
+                From studio-grade audio and ultralight laptops to home essentials and modern apparel — curated quality, transparent pricing, and fast doorstep delivery.
+              </p>
+              <div class="hero-actions">
+                <a href="/products.html" class="btn btn-primary btn-lg">
+                  <i data-lucide="shopping-bag" style="width:18px;height:18px;"></i>
+                  Shop Collection
+                </a>
+                <a href="/products.html?offers=true" class="btn btn-secondary btn-lg">
+                  <i data-lucide="zap" style="width:18px;height:18px;color:var(--accent);"></i>
+                  Explore Deals
+                </a>
+              </div>
+              <div class="hero-stats">
+                <div class="hero-stat">
+                  <strong id="hero-product-count">24+</strong>
+                  <span>Curated Products</span>
+                </div>
+                <div class="hero-stat">
+                  <strong>6</strong>
+                  <span>Top Categories</span>
+                </div>
+                <div class="hero-stat">
+                  <strong>4.8/5</strong>
+                  <span>Average Rating</span>
+                </div>
+              </div>
+            </div>
+            <div class="hero-media">
+              <img src="/images/hero-banner.jpg" alt="NovaMart featured electronics and lifestyle products" />
+            </div>
+          </div>
+
+          <!-- Trust Bar -->
+          <div class="trust-bar">
+            <div class="trust-item">
+              <div class="trust-icon"><i data-lucide="truck" style="width:20px;height:20px;"></i></div>
+              <div>
+                <h4>Free Express Shipping</h4>
+                <p>On every order over $75</p>
+              </div>
+            </div>
+            <div class="trust-item">
+              <div class="trust-icon"><i data-lucide="shield-check" style="width:20px;height:20px;"></i></div>
+              <div>
+                <h4>Secure JWT Checkout</h4>
+                <p>Protected account &amp; orders</p>
+              </div>
+            </div>
+            <div class="trust-item">
+              <div class="trust-icon"><i data-lucide="rotate-ccw" style="width:20px;height:20px;"></i></div>
+              <div>
+                <h4>30-Day Easy Returns</h4>
+                <p>Hassle-free replacement policy</p>
+              </div>
+            </div>
+            <div class="trust-item">
+              <div class="trust-icon"><i data-lucide="headphones" style="width:20px;height:20px;"></i></div>
+              <div>
+                <h4>Dedicated Support</h4>
+                <p>Always here to help you shop</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories Section -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <div class="section-kicker">Browse By Department</div>
+              <h2 class="section-title">Shop by Category</h2>
+              <p class="section-subtitle">Find exactly what you need across our six hand-picked collections.</p>
+            </div>
+            <a href="/products.html" class="section-link">
+              View All <i data-lucide="arrow-right" style="width:15px;height:15px;"></i>
+            </a>
+          </div>
+          <div class="categories-grid" id="categories-grid"></div>
+        </div>
+      </section>
+
+      <!-- Featured Products -->
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <div class="section-kicker">Hand-Picked Highlights</div>
+              <h2 class="section-title">Featured Products</h2>
+              <p class="section-subtitle">Customer favorites loved for design, performance, and value.</p>
+            </div>
+            <a href="/products.html?featured=true" class="section-link">
+              Explore Featured <i data-lucide="arrow-right" style="width:15px;height:15px;"></i>
+            </a>
+          </div>
+          <div class="products-grid" id="featured-grid"></div>
+        </div>
+      </section>
+
+      <!-- Special Offers Promo Banners -->
+      <section class="section">
+        <div class="container">
+          <div class="promo-grid">
+            <div class="promo-card promo-card-blue">
+              <div>
+                <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;">LIMITED TIME OFFER</span>
+                <h3>Extra 10% Off Your First Order</h3>
+                <p>Apply coupon <span class="promo-code">NOVA10</span> at cart or checkout and enjoy instant savings on any product across the store.</p>
+              </div>
+              <div>
+                <a href="/products.html" class="btn btn-white">
+                  Start Shopping <i data-lucide="arrow-right" style="width:16px;height:16px;"></i>
+                </a>
+              </div>
+            </div>
+            <div class="promo-card promo-card-purple">
+              <div>
+                <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;">BIG SAVINGS</span>
+                <h3>Save $20 on Orders Over $100</h3>
+                <p>Upgrade your setup or refresh your home and unlock instant flat savings with <span class="promo-code">SAVE20</span>.</p>
+              </div>
+              <div>
+                <a href="/products.html?offers=true" class="btn btn-white">
+                  Browse Deals <i data-lucide="zap" style="width:16px;height:16px;"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Special Offers Products -->
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <div class="section-kicker">Flash Savings</div>
+              <h2 class="section-title">Special Offers &amp; Deals</h2>
+              <p class="section-subtitle">Unbeatable markdowns on trending electronics, sneakers, espresso makers, and more.</p>
+            </div>
+            <a href="/products.html?offers=true" class="section-link">
+              All Offers <i data-lucide="arrow-right" style="width:15px;height:15px;"></i>
+            </a>
+          </div>
+          <div class="products-grid" id="offers-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+
+    <script src="/vendor/lucide/lucide.min.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/state.js"></script>
+    <script src="/js/ui.js"></script>
+    <script src="/js/home.js"></script>
+  </body>
+</html>

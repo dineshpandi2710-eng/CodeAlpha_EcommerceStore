@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#dbeafe" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="48%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="darkMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="290" r="220" fill="url(#glow)"/>
+  
+    <ellipse cx="300" cy="458" rx="215" ry="26" fill="#334155" opacity="0.24" filter="url(#shadow)"/>
+    <!-- Base Tray -->
+    <rect x="86" y="388" width="428" height="44" rx="14" fill="#0f172a"/>
+    <rect x="98" y="382" width="194" height="14" rx="6" fill="#334155"/>
+    <rect x="308" y="382" width="194" height="14" rx="6" fill="#334155"/>
+    <!-- Left Dumbbell -->
+    <g transform="translate(0,0)">
+      <rect x="116" y="232" width="46" height="158" rx="10" fill="url(#darkMetal)"/>
+      <rect x="128" y="250" width="22" height="122" rx="6" fill="#2563eb"/>
+      <rect x="162" y="294" width="68" height="34" rx="8" fill="url(#metal)"/>
+      <rect x="230" y="232" width="46" height="158" rx="10" fill="url(#darkMetal)"/>
+      <rect x="242" y="250" width="22" height="122" rx="6" fill="#2563eb"/>
+      <circle cx="116" cy="311" r="24" fill="#1e293b" stroke="#3b82f6" stroke-width="4"/>
+      <circle cx="116" cy="311" r="8" fill="#60a5fa"/>
+    </g>
+    <!-- Right Dumbbell -->
+    <g transform="translate(210,0)">
+      <rect x="116" y="232" width="46" height="158" rx="10" fill="url(#darkMetal)"/>
+      <rect x="128" y="250" width="22" height="122" rx="6" fill="#7c3aed"/>
+      <rect x="162" y="294" width="68" height="34" rx="8" fill="url(#metal)"/>
+      <rect x="230" y="232" width="46" height="158" rx="10" fill="url(#darkMetal)"/>
+      <rect x="242" y="250" width="22" height="122" rx="6" fill="#7c3aed"/>
+      <circle cx="276" cy="311" r="24" fill="#1e293b" stroke="#8b5cf6" stroke-width="4"/>
+      <circle cx="276" cy="311" r="8" fill="#a78bfa"/>
+    </g>
+  
+</svg>

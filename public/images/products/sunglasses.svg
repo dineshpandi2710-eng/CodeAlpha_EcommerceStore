@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#dbeafe" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="48%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="darkMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="290" r="220" fill="url(#glow)"/>
+  
+    <defs>
+      <linearGradient id="lens" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#1e3a8a"/>
+        <stop offset="50%" stop-color="#3b82f6"/>
+        <stop offset="100%" stop-color="#4c1d95"/>
+      </linearGradient>
+    </defs>
+    <ellipse cx="300" cy="395" rx="190" ry="20" fill="#1e293b" opacity="0.18" filter="url(#shadow)"/>
+    <path d="M90 250 L250 250 Q268 250 272 280 Q276 346 218 358 Q138 370 112 320 Q88 272 90 250 Z" fill="url(#lens)" stroke="#cbd5e1" stroke-width="8"/>
+    <path d="M510 250 L350 250 Q332 250 328 280 Q324 346 382 358 Q462 370 488 320 Q512 272 510 250 Z" fill="url(#lens)" stroke="#cbd5e1" stroke-width="8"/>
+    <path d="M250 264 Q300 246 350 264" fill="none" stroke="#94a3b8" stroke-width="8" stroke-linecap="round"/>
+    <path d="M238 246 L362 246" fill="none" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+    <path d="M128 268 L178 268 L142 326 L122 308 Z" fill="#fff" opacity="0.22"/>
+    <path d="M368 268 L418 268 L382 326 L362 308 Z" fill="#fff" opacity="0.22"/>
+    <path d="M90 254 L62 232" stroke="#94a3b8" stroke-width="7" stroke-linecap="round"/>
+    <path d="M510 254 L538 232" stroke="#94a3b8" stroke-width="7" stroke-linecap="round"/>
+  
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#e9d5ff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#e9d5ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="48%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="darkMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="290" r="220" fill="url(#glow)"/>
+  
+    <defs>
+      <linearGradient id="whiteBottle" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#e2e8f0"/>
+        <stop offset="35%" stop-color="#ffffff"/>
+        <stop offset="100%" stop-color="#cbd5e1"/>
+      </linearGradient>
+      <linearGradient id="blueBottle" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#93c5fd"/>
+        <stop offset="35%" stop-color="#dbeafe"/>
+        <stop offset="100%" stop-color="#60a5fa"/>
+      </linearGradient>
+    </defs>
+    <ellipse cx="300" cy="488" rx="190" ry="22" fill="#64748b" opacity="0.22" filter="url(#shadow)"/>
+    <!-- Pump Cleanser -->
+    <rect x="148" y="138" width="22" height="54" rx="4" fill="#cbd5e1"/>
+    <path d="M132 138 Q160 128 198 142 L198 152 L132 148 Z" fill="#475569"/>
+    <rect x="108" y="190" width="102" height="292" rx="18" fill="url(#whiteBottle)" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="122" y="268" width="74" height="122" rx="8" fill="#eff6ff"/>
+    <rect x="136" y="302" width="46" height="5" rx="2.5" fill="#2563eb"/>
+    <rect x="142" y="318" width="34" height="4" rx="2" fill="#94a3b8"/>
+    <!-- Toner Bottle -->
+    <rect x="260" y="192" width="52" height="44" rx="10" fill="#334155"/>
+    <rect x="234" y="236" width="104" height="246" rx="20" fill="url(#blueBottle)" stroke="#93c5fd" stroke-width="2"/>
+    <rect x="248" y="294" width="76" height="106" rx="8" fill="#ffffff" opacity="0.88"/>
+    <rect x="264" y="330" width="44" height="5" rx="2.5" fill="#7c3aed"/>
+    <rect x="270" y="346" width="32" height="4" rx="2" fill="#94a3b8"/>
+    <!-- Cream Jar -->
+    <rect x="366" y="352" width="128" height="32" rx="10" fill="#7c3aed"/>
+    <rect x="372" y="384" width="116" height="98" rx="20" fill="url(#whiteBottle)" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="392" y="418" width="76" height="34" rx="6" fill="#f5f3ff"/>
+    <rect x="408" y="432" width="44" height="5" rx="2.5" fill="#7c3aed"/>
+  
+</svg>

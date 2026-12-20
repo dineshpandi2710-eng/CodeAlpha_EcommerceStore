@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#c7d2fe" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#c7d2fe" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="48%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="darkMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="290" r="220" fill="url(#glow)"/>
+  
+    <defs>
+      <linearGradient id="pack" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#4338ca"/>
+        <stop offset="55%" stop-color="#2563eb"/>
+        <stop offset="100%" stop-color="#1e3a8a"/>
+      </linearGradient>
+    </defs>
+    <ellipse cx="300" cy="502" rx="140" ry="20" fill="#1e3a8a" opacity="0.24" filter="url(#shadow)"/>
+    <path d="M262 124 Q300 84 338 124" fill="none" stroke="#0f172a" stroke-width="16" stroke-linecap="round"/>
+    <rect x="174" y="128" width="252" height="362" rx="68" fill="url(#pack)"/>
+    <path d="M192 228 Q300 202 408 228 L412 436 Q412 478 366 478 L234 478 Q188 478 188 436 Z" fill="#1e293b" opacity="0.26"/>
+    <rect x="220" y="294" width="160" height="154" rx="26" fill="#0f172a" opacity="0.32" stroke="#93c5fd" stroke-width="2" stroke-opacity="0.4"/>
+    <rect x="242" y="314" width="116" height="8" rx="4" fill="#cbd5e1" opacity="0.7"/>
+    <rect x="210" y="200" width="180" height="12" rx="6" fill="#a78bfa"/>
+    <rect x="246" y="366" width="108" height="14" rx="7" fill="#60a5fa" opacity="0.8"/>
+    <rect x="160" y="346" width="24" height="106" rx="10" fill="#0f172a" opacity="0.5"/>
+    <rect x="416" y="346" width="24" height="106" rx="10" fill="#0f172a" opacity="0.5"/>
+  
+</svg>

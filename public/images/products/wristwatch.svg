@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#dbeafe" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#dbeafe" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="48%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="darkMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="290" r="220" fill="url(#glow)"/>
+  
+    <ellipse cx="300" cy="512" rx="88" ry="18" fill="#0f172a" opacity="0.22" filter="url(#shadow)"/>
+    <rect x="254" y="68" width="92" height="142" rx="14" fill="#451a03"/>
+    <rect x="254" y="390" width="92" height="142" rx="14" fill="#451a03"/>
+    <rect x="264" y="84" width="72" height="114" rx="8" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6 6"/>
+    <rect x="264" y="402" width="72" height="114" rx="8" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6 6"/>
+    <rect x="414" y="280" width="22" height="40" rx="6" fill="url(#metal)"/>
+    <rect x="408" y="228" width="16" height="24" rx="4" fill="url(#metal)"/>
+    <rect x="408" y="348" width="16" height="24" rx="4" fill="url(#metal)"/>
+    <circle cx="300" cy="300" r="122" fill="url(#metal)" stroke="#64748b" stroke-width="3"/>
+    <circle cx="300" cy="300" r="106" fill="#0f172a"/>
+    <circle cx="300" cy="300" r="98" fill="#1e293b"/>
+    <line x1="300" y1="226" x2="300" y2="210" stroke="#60a5fa" stroke-width="4" stroke-linecap="round"/><line x1="341" y1="228.98591688967605" x2="345" y2="222.05771365940052" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/><line x1="371.014083110324" y1="259" x2="377.9422863405995" y2="255" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/><line x1="374" y1="300" x2="390" y2="300" stroke="#60a5fa" stroke-width="4" stroke-linecap="round"/><line x1="371.014083110324" y1="341" x2="377.9422863405995" y2="345" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/><line x1="341" y1="371.01408311032395" x2="345" y2="377.9422863405995" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/><line x1="300" y1="374" x2="300" y2="390" stroke="#60a5fa" stroke-width="4" stroke-linecap="round"/><line x1="259" y1="371.014083110324" x2="255.00000000000003" y2="377.9422863405995" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/><line x1="228.98591688967602" y1="341" x2="222.05771365940052" y2="345" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/><line x1="226" y1="300" x2="210" y2="300" stroke="#60a5fa" stroke-width="4" stroke-linecap="round"/><line x1="228.98591688967605" y1="259" x2="222.05771365940052" y2="255" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/><line x1="258.99999999999994" y1="228.98591688967605" x2="254.99999999999994" y2="222.05771365940052" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="264" cy="300" r="24" fill="#0f172a" stroke="#475569" stroke-width="2"/>
+    <circle cx="336" cy="300" r="24" fill="#0f172a" stroke="#475569" stroke-width="2"/>
+    <circle cx="300" cy="342" r="22" fill="#0f172a" stroke="#475569" stroke-width="2"/>
+    <line x1="300" y1="300" x2="254" y2="262" stroke="#f8fafc" stroke-width="6" stroke-linecap="round"/>
+    <line x1="300" y1="300" x2="352" y2="246" stroke="#f8fafc" stroke-width="4" stroke-linecap="round"/>
+    <line x1="300" y1="300" x2="318" y2="372" stroke="#7c3aed" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="300" cy="300" r="7" fill="#60a5fa"/>
+  
+</svg>
